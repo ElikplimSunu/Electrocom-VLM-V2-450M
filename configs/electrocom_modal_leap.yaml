@@ -1,0 +1,78 @@
+# ElectroCom61 VLM Fine-tuning with leap-finetune on Modal
+# Multi-task training: grounding + VQA + captioning
+
+project_name: "electrocom-vlm"
+model_name: "LiquidAI/LFM2.5-VL-450M"
+training_type: "vlm_sft"
+
+# Dataset configuration
+dataset:
+  # We'll use custom JSONL files from Modal volume
+  path: "/electrocom-vlm/leap_electrocom_grounding_train.jsonl"
+  type: "vlm_sft"
+  test_size: 0.0  # We have separate eval files
+  eval_path: "/electrocom-vlm/leap_electrocom_grounding_eval.jsonl"
+
+# Training configuration
+training_config:
+  extends: "DEFAULT_VLM_SFT"
+  
+  # Training hyperparameters
+  num_train_epochs: 3
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 4  # Effective batch size = 16
+  learning_rate: 2.0e-4
+  warmup_ratio: 0.03
+  lr_scheduler_type: "cosine"
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  
+  # Optimization
+  optim: "adamw_torch"
+  bf16: true
+  tf16: true
+  
+  # Logging and evaluation
+  logging_steps: 10
+  eval_strategy: "steps"
+  eval_steps: 100
+  save_steps: 100
+  save_total_limit: 3
+  load_best_model_at_end: true
+  metric_for_best_model: "eval_loss"
+  greater_is_better: false
+  
+  # Data processing
+  max_seq_length: 2048
+  dataloader_num_workers: 4
+  
+  # Experiment tracking (optional - uncomment to enable)
+  # tracker: "trackio"
+  # trackio_space_id: "your-username/electrocom-vlm-dashboard"
+
+# LoRA configuration
+peft_config:
+  extends: "DEFAULT_VLM_LORA"
+  use_peft: true
+  lora_r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+# Modal configuration
+modal:
+  gpu: "H100"
+  timeout: 7200  # 2 hours
+  output_volume: "electrocom-vlm"
+  output_dir: "/outputs"
+  detach: false  # Set to true to run in background
+  secrets:
+    - "huggingface-secret"

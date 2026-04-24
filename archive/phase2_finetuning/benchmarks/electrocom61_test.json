@@ -1,0 +1,1027 @@
+[
+  {
+    "image": "IMG_20240220_114159_jpg.rf.0f552fb476fb128439104386f388a9e1.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Fuse-Base, Diode, Bluetooth-Module, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240309_114140_jpg.rf.10d5c63d601ba51b7d3b7f2105a11b85.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IC-Base-14-Pin"
+  },
+  {
+    "image": "IMG20240228131658_jpg.rf.1ee0658dc4471a39544b0dbdbfbfbb3c.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Pin-Header, Tact-Switch, Rocker-Switch, Capacitor-10mf, Zener-Diode"
+  },
+  {
+    "image": "IMG20240220115100_jpg.rf.d1e0338cb21d08c8f1ac016ef5b80358.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Fuse, Diode, High-Voltage-Ceramic-Capacitor, Bluetooth-Module"
+  },
+  {
+    "image": "IMG20240228124453_jpg.rf.2a9310ee50d085af5f0a6cc719399530.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Tact-Switch, Pin-Header, Arduino-Nano, Rocker-Switch, 1-5-Volt-Battery, IGBT, MOSFET, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240309_113834_jpg.rf.a00f74b8ff0f1f083009839ab52267e7.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, Bridge-Rectifier, Water-Sensor"
+  },
+  {
+    "image": "IMG20240306143551_jpg.rf.7741f027f005c7bc1bf39d271abfcd68.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_5279_JPG.rf.628e3b503a2320fe33ef0b45d731aa38.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, OLED-Display, Arduino-Uno, ESP32"
+  },
+  {
+    "image": "IMG_20240306_120259_jpg.rf.0af669d95432e3687176e0aebca1836d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, 3-3-Volt-Battery, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240220_135316_jpg.rf.86ecdcb8ede74080b37939b00a813356.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Motor-Driver, Inductor, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240228_125641_jpg.rf.7bec5fd95a8de6f97f14bbeb3deaf8ae.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano, Rocker-Switch, 1-5-Volt-Battery, IGBT, Keypad"
+  },
+  {
+    "image": "IMG_20240228_123102_jpg.rf.b9f18438512804aca24c2bd0c4b72299.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, MOSFET, Capacitor-10mf, BJT-Transistor, Soil-Moisture-Sensor"
+  },
+  {
+    "image": "IMG20240220134651_jpg.rf.fb74ba5d99ba2393de9b6fcba342fb8a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Inductor, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG20240228135553_jpg.rf.eba81894b805784244573adc6e27013c.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, Arduino-Nano, Tact-Switch, Rocker-Switch, IGBT, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, MOSFET, Capacitor-10mf, BJT-Transistor, Keypad, NTC-Thermistor, Zener-Diode"
+  },
+  {
+    "image": "IMG20240220120712_jpg.rf.96d18ff8984936b546ae711b100700f7.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Fuse-Base, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240309115014_jpg.rf.ff12164246fc231f2ec876ee1fd2c8b4.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Motion-Sensor, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240228_123700_jpg.rf.f129c8b787843039cd11e35552fdd0c4.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano"
+  },
+  {
+    "image": "IMG20240306144311_jpg.rf.8e5e511d633218a92292a3e717375bf8.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240228_141050_jpg.rf.30a351721524a996d3ecd2acc61bb960.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Capacitor-10mf, BJT-Transistor, Pin-Header, Low-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240309113417_jpg.rf.97d14d5a33935de3ba341eac65df071a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor"
+  },
+  {
+    "image": "IMG_20240309_115840_jpg.rf.6925c2be2eeddc221ffae03b2d646fd4.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, IC-Base-14-Pin, Bridge-Rectifier"
+  },
+  {
+    "image": "IMG_20240220_135627_jpg.rf.0a74794fb5ce1f8eecb7d53f0effdb5e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, 9-Volt-Battery, IC-Chip"
+  },
+  {
+    "image": "IMG20240220133619_jpg.rf.8f5000c4ec4a4bd7f7171c5ceb22d602.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Motor-Driver, Inductor, 9-Volt-Battery, IC-Chip"
+  },
+  {
+    "image": "IMG_20240220_133130_jpg.rf.eba77575e367ac0e848c7ed46fc5903e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Push-Switch, Inductor, Buzzer"
+  },
+  {
+    "image": "IMG_20240220_132849_jpg.rf.da9b465f39e5e8d432bdfb22bcbab693.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Push-Switch, Inductor, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240220_132702_jpg.rf.9afbefef4012ba90e2c01a45ace97118.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, 9-Volt-Battery, IC-Chip"
+  },
+  {
+    "image": "IMG20240228123642_jpg.rf.ea1b858851d68488ef362a87b3f5037e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, IGBT, Capacitor-470mf, Fuse, Keypad, NTC-Thermistor, Soil-Moisture-Sensor"
+  },
+  {
+    "image": "IMG20240309112551_jpg.rf.60492e479f3c0b12a33c08d5e55c01b7.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Water-Sensor, IC-Base-14-Pin, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240228_131530_jpg.rf.a3e99f65a75bf1d59df6c102f3d7bb9e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IGBT, 1-5-Volt-Battery, Capacitor-470mf, MOSFET, Low-Voltage-Ceramic-Capacitor, BJT-Transistor, Keypad, NTC-Thermistor, Soil-Moisture-Sensor"
+  },
+  {
+    "image": "IMG20240306144250_jpg.rf.3707cd5226a50fe9f9c3ba8b308d7420.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Mega, TCRT5000, 7-Segment-Display, Buck-Converter"
+  },
+  {
+    "image": "IMG20240303110414_jpg.rf.691bbd7eca1f9a50e1ed06825e417172.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240309_113550_jpg.rf.2b51b28276f4c688962ca5a71b951754.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, Humidity-Sensor, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240228_133205_jpg.rf.703954a1693df222aa794866394d35cc.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, Tact-Switch, 1-5-Volt-Battery, IGBT, MOSFET, Capacitor-10mf"
+  },
+  {
+    "image": "IMG_20240309_112657_jpg.rf.581891d5b4996d3cafae13d413193c05.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240309_112934_jpg.rf.3355d61862de284fb4d077c88001e4ae.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Water-Sensor, IC-Base-14-Pin, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG20240309113622_jpg.rf.6732f6ff991f411c6f24bf80081ed7c9.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "GSM-Module, Trimmer-Potentiometer, IC-Base-14-Pin, Motion-Sensor"
+  },
+  {
+    "image": "IMG20240228132935_jpg.rf.4e48dbee62b520471322d8e85eb76303.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano, Rocker-Switch, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, BJT-Transistor, Keypad, NTC-Thermistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG20240306115356_jpg.rf.8b554c7e17663b5acb2d3ca35c1435d8.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240306_143742_jpg.rf.8c2c0bf64346f4d0d887d9dbe81a7cd4.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240219_115342_jpg.rf.e0ac84daf7ebae808e72b4262a666558.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LDR-Sensor, Film-Capacitor, MLC-Capacitor, Sonar-Sensor"
+  },
+  {
+    "image": "IMG_20240303_110324_jpg.rf.c8119350ae364bf9a091a6a2fd7d3b8a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240228_132304_jpg.rf.9ad02584b327437c45fb118005bf821c.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "NTC-Thermistor, IGBT, Pin-Header, Low-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240228131317_jpg.rf.437b2288d1052fbb817ca20bdfe4e14a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IGBT, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, 1-5-Volt-Battery, BJT-Transistor, Keypad, NTC-Thermistor"
+  },
+  {
+    "image": "IMG20240303111312_jpg.rf.4e9622644a995b74cf13a5632baaa0f0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG20240306143620_jpg.rf.f146c19a5615d687720c0e4f8cf2a835.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240306_115212_jpg.rf.11cf9b22ebc8c34e923a759a54c1624e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "1-5-Volt-Battery, 3-3-Volt-Battery"
+  },
+  {
+    "image": "IMG_20240309_113723_jpg.rf.e5cff6f8234a1e533956d2d457f9ec14.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_5258_JPG.rf.4775a060d228ff97c956687dc99c00a0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Sonar-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_5314_JPG.rf.9eb98caef1746b2425b32ff5831207f1.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, OLED-Display, Arduino-Uno"
+  },
+  {
+    "image": "IMG_20240219_114018_jpg.rf.cc4cd7e4ff37ab830c5c2486c64928cb.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LDR-Sensor, Film-Capacitor, Sonar-Sensor, Motor-Driver, MLC-Capacitor, Gas-Sensor"
+  },
+  {
+    "image": "IMG20240219113649_jpg.rf.739000e43b9a609949208514a7f7a363.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LDR-Sensor, Film-Capacitor, Sonar-Sensor, Motor-Driver, MLC-Capacitor, Gas-Sensor"
+  },
+  {
+    "image": "IMG_5227_JPG.rf.9cda8d3da2185be5734de8ab4043b206.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG20240309112459_jpg.rf.f2f5b12f9e6ee60fc4a21900c6c30950.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG20240228125647_jpg.rf.8815024701d86cee3b7cf47770db4287.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, Tact-Switch, Capacitor-470mf, MOSFET, Capacitor-10mf, BJT-Transistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240220_132104_jpg.rf.17babf06563ff7f0245b954ad07082bc.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Push-Switch, Inductor, IC-Chip, Buzzer"
+  },
+  {
+    "image": "IMG20240220135003_jpg.rf.dc15732106daa440f79b169b6f4e1bd9.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LCD-Display, Inductor, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG_5231_JPG.rf.27e3293413d73eb843e2c4931afa8bfb.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240309_113625_jpg.rf.5e31475aed19167bf813daecb500270d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, Humidity-Sensor, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240219_115224_jpg.rf.5f67037e074d7be714f5f45783a15fcd.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LDR-Sensor, Film-Capacitor, Sonar-Sensor, Motor-Driver, MLC-Capacitor, Gas-Sensor"
+  },
+  {
+    "image": "IMG_20240220_121536_jpg.rf.586596b30ec2e3ba5fb7dee0decda0e3.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240309115204_jpg.rf.1671fdd07f252ac94f4d03a6b0d1d8bf.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, Humidity-Sensor, Bridge-Rectifier, Motion-Sensor"
+  },
+  {
+    "image": "IMG_20240309_115756_jpg.rf.a40490bd6abd60f95255a99b9b761340.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "GSM-Module, IC-Base-14-Pin, Relay-Module, Bridge-Rectifier"
+  },
+  {
+    "image": "IMG_20240309_114741_jpg.rf.978c3ec24fde2a0dfa63e79171ae78f0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Motion-Sensor, IC-Base-14-Pin, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG20240306143950_jpg.rf.c6f94ec40dff9bbefa9d7b5f62305064.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG20240228131921_01_jpg.rf.499285664f7a2269be464b7f9c04c3f2.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Tact-Switch, Pin-Header, Rocker-Switch, Low-Voltage-Ceramic-Capacitor, Capacitor-10mf, BJT-Transistor, NTC-Thermistor, Zener-Diode"
+  },
+  {
+    "image": "IMG20240228133659_01_jpg.rf.3906dd240d26469fb41bc84188d1cb5c.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Arduino-Nano, Rocker-Switch, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, MOSFET, BJT-Transistor, Keypad, NTC-Thermistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240306_121004_jpg.rf.df33d1000f8f6b4c01ee93ef518a61d2.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, 3-3-Volt-Battery, Arduino-Mega, Raindrops-Module, Breadboard"
+  },
+  {
+    "image": "IMG_20240220_120146_jpg.rf.6e384cb143d3899adc87d26a3be971cf.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240303111224_jpg.rf.0cb9be849b5133341b95270349e224a2.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "FT-232-USB-Serial-Module, ESP32-CAM, DC-Motor"
+  },
+  {
+    "image": "IMG20240417115121_jpg.rf.13be37c45ead033f9d0ad1eb6b5d49e6.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Resistor, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240417_115155_jpg.rf.70ab43ef5bac80b97d24b52ad710b961.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Heat-Sink, Resistor"
+  },
+  {
+    "image": "IMG20240220114517_jpg.rf.04a180b57af90fa9de100a1fff18493b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Bluetooth-Module, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_5146_JPG.rf.78a2f8d3c5aaf0650fce6cee7c4b6b83.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Sonar-Sensor, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240228_124619_jpg.rf.8b7faa9b763ae03eebb1c08260f899b1.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Capacitor-10mf, BJT-Transistor, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf"
+  },
+  {
+    "image": "IMG_20240228_132345_jpg.rf.cf6a5fd3a131e46c4df392870e8157d0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Pin-Header, IGBT, Low-Voltage-Ceramic-Capacitor, NTC-Thermistor, Zener-Diode"
+  },
+  {
+    "image": "IMG_5250_JPG.rf.7ba529c0533023be529c6079f8dc4a86.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Sonar-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG20240309112703_jpg.rf.8c7a677abdba7e75dbf5dddb42d89986.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Motion-Sensor, IC-Base-14-Pin, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240228_135620_jpg.rf.951b7f77c51f44d38b00c864b84de6d7.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, Arduino-Nano, Tact-Switch, Rocker-Switch, 1-5-Volt-Battery, Low-Voltage-Ceramic-Capacitor, IGBT, MOSFET, Capacitor-10mf, Capacitor-470mf, BJT-Transistor, Keypad, NTC-Thermistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240219_113730_jpg.rf.43bcf0a8aa798b429ab2c0df3544050a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Motor-Driver, Sonar-Sensor, MLC-Capacitor"
+  },
+  {
+    "image": "IMG20240220133854_jpg.rf.9f3c735ec1e8cd41f8bc3f804a58fa3a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, Motor-Driver, Inductor, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240228_135625_jpg.rf.82d14d356fd47cd746f2bc026e1bc4de.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Rocker-Switch, IGBT, Capacitor-470mf, Keypad, Soil-Moisture-Sensor"
+  },
+  {
+    "image": "IMG20240220114741_jpg.rf.48fb8e9ea7f7be7950b669678d98fa07.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Heat-Sink, Fuse-Base, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240220115109_jpg.rf.78565e6efae921fc5eca8bb70668e3ad.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Fuse, Diode, High-Voltage-Ceramic-Capacitor, Bluetooth-Module"
+  },
+  {
+    "image": "IMG20240228123723_jpg.rf.a9fa093d25b382134ff04f0dda702db6.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "NTC-Thermistor, Fuse, IGBT"
+  },
+  {
+    "image": "IMG_5300_JPG.rf.7617b4a6f59b97e8aa621425bd37e306.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, OLED-Display, Arduino-Uno, ESP32"
+  },
+  {
+    "image": "IMG_20240220_135410_jpg.rf.301c2957b7e25e18602c0cc3354047fa.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Motor-Driver, Inductor, 9-Volt-Battery, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240309_115958_jpg.rf.b9d023a0f6ab45d90a1d6b509fc05c3b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "GSM-Module, Humidity-Sensor, Relay-Module, Motion-Sensor"
+  },
+  {
+    "image": "IMG_5240_JPG.rf.a372077df3a7990dbfb9160db1229128.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Sonar-Sensor, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG20240228132456_jpg.rf.eb64c1ed2dbcd1e6aa3444ccbcac9c4c.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Tact-Switch, Rocker-Switch, 1-5-Volt-Battery, Capacitor-10mf, BJT-Transistor, Keypad, Soil-Moisture-Sensor"
+  },
+  {
+    "image": "IMG_20240303_110113_jpg.rf.6391ffd4829f13ad169dcc9940182129.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "FT-232-USB-Serial-Module, DC-Motor"
+  },
+  {
+    "image": "IMG20240220134537_jpg.rf.6e9cb5dae19821e0db09299098502a1e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Inductor, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG20240417115151_jpg.rf.e17a341aeb82ba75a36bcba2cc2c1a73.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Film-Capacitor, Zener-Diode, Resistor, Servo-Motor"
+  },
+  {
+    "image": "IMG20240228131634_jpg.rf.10baba083450a3ed73a61b03d4cb014f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Tact-Switch, Zener-Diode, Pin-Header, Capacitor-10mf"
+  },
+  {
+    "image": "IMG_20240220_135322_jpg.rf.2d994b0cc8f3802324cdcbdcb6fdd82f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Push-Switch, LCD-Display, Motor-Driver, Inductor, 9-Volt-Battery, Servo-Motor"
+  },
+  {
+    "image": "IMG_5304_JPG.rf.5fd7f6e7ae7269eb51d34916a28a5948.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, OLED-Display"
+  },
+  {
+    "image": "IMG_20240220_121405_jpg.rf.955301391da1ddddbb0261c30bccaedd.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Heat-Sink, Diode, Fuse-Base, Bluetooth-Module, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240309_113711_jpg.rf.8bff1ea46ff73dba44517862ff57d0a5.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Humidity-Sensor"
+  },
+  {
+    "image": "IMG20240309114846_jpg.rf.9cf50aeb9825d11f47ea42ad302cc2a0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Motion-Sensor, IC-Base-14-Pin, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240220_115127_jpg.rf.2ef9da86f74753542d0dc9991f49f8aa.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_115849_jpg.rf.bbb5356805697fdfec52649f14a1a613.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Fuse-Base, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_121153_jpg.rf.b72d5c89649bea09b7e40a57be3286d1.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Diode, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_120420_jpg.rf.b13a9f50d46f1573627ffa5d272f5f4e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240309_115637_jpg.rf.d11c1ededec619711299428046b1026f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240306_144146_jpg.rf.16ef13c3da594c732895ca0c74d170f3.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240220_115539_jpg.rf.eda7266da9458a76b702c7f881428cc7.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240220120706_jpg.rf.b1dff83806d49403b448742f4f1c5f51.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Fuse-Base, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_115502_jpg.rf.caca3a276324e9f03b4c1615f4b80654.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_132601_jpg.rf.e135d5eb0963addffeef0116f2859568.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Motor-Driver, Inductor, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG20240220120432_jpg.rf.c9512f6a6925f4af0e4b0f4d9f07af3f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_133352_jpg.rf.bf2311f408e9b230dd5bd8f847f3a719.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Motor-Driver, Inductor, 9-Volt-Battery, Buzzer"
+  },
+  {
+    "image": "IMG20240228142403_jpg.rf.a435ebefe7741245109277088757e380.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Arduino-Nano, Pin-Header, Rocker-Switch, 1-5-Volt-Battery, Capacitor-470mf, Keypad, Soil-Moisture-Sensor"
+  },
+  {
+    "image": "IMG_20240228_140555_jpg.rf.5d923cfa5b47e55090dfe75b09aa12f8.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Tact-Switch, BJT-Transistor, Zener-Diode, Low-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240228_131018_jpg.rf.5b86dbc31381d86a84c689715c53f71a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, Tact-Switch, Arduino-Nano, Rocker-Switch, MOSFET, Capacitor-10mf, Fuse, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240219_114214_jpg.rf.9bab4688773675e4df3250dfa834ccee.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Sonar-Sensor, Gas-Sensor"
+  },
+  {
+    "image": "IMG_20240228_133010_jpg.rf.4d6436bd9fd0c23d38d67d236e661b37.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Tact-Switch, Pin-Header, 1-5-Volt-Battery, IGBT, MOSFET, Capacitor-10mf"
+  },
+  {
+    "image": "IMG20240306121026_jpg.rf.95a158a09cf951fb282d828f12e83121.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, TCRT5000"
+  },
+  {
+    "image": "IMG20240306143713_jpg.rf.307965d5bf18e193a696c151caee496f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240309_114006_jpg.rf.4e16accad12dface4a511baeb33f13bb.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "GSM-Module"
+  },
+  {
+    "image": "IMG_20240220_131552_jpg.rf.71080158437bc9ae0f7d54ae707c240c.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Motor-Driver, Inductor, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG20240220134719_jpg.rf.08f603752d2605e2714f8c5bcfe7a50f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Inductor, IC-Chip"
+  },
+  {
+    "image": "IMG_20240228_124433_jpg.rf.f0c84e41af2702587786a3a01f9ce87d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "NTC-Thermistor"
+  },
+  {
+    "image": "IMG20240220134311_jpg.rf.c86c6215934b48228e7e922810f1dc4d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, Motor-Driver, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG20240303110734_jpg.rf.908199f7e1fc14639e5a01dc803b0a5d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG20240306115416_jpg.rf.227130def0038d5eff3592e8309e8762.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG20240309114604_jpg.rf.562e29307759de4a2210a4ae3ebd519b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240228_133453_jpg.rf.2d57d46c2c65f294a27aa5a65b64fb2d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano, Zener-Diode, Keypad"
+  },
+  {
+    "image": "IMG_20240303_110048_jpg.rf.c50edfb679bdaba9931fef8a32fe0f5a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Taper-Potentiometer, DC-Motor"
+  },
+  {
+    "image": "IMG_20240309_114840_jpg.rf.093337ac18ab6f932bedcb9b9964fa32.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Motion-Sensor, IC-Base-14-Pin, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_5212_JPG.rf.64d6edbe30bd3be32e1a4e764c147bb0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240303_110904_jpg.rf.f2c156f565c5f914b60718aaaef7e6a0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240306_120025_jpg.rf.8b0845d16314799cc4f470ec7b37f810.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "TCRT5000, 7-Segment-Display, Breadboard"
+  },
+  {
+    "image": "IMG_20240303_110412_jpg.rf.e84776e98b94a3137555090d892852a2.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240220_120314_jpg.rf.8f38f201a072e90254dbe3bedc28e441.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_132642_jpg.rf.419401059068264b9fcf74cdfd31a4c3.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IC-Chip, Buzzer"
+  },
+  {
+    "image": "IMG20240303110406_jpg.rf.093c14ba8b00880183879855c7ac7c55.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240303_111206_jpg.rf.d258c6e53736840c89e8a0320e08ce36.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "FT-232-USB-Serial-Module, ESP32-CAM, 3-3-Volt-Battery"
+  },
+  {
+    "image": "IMG_5229_JPG.rf.716e8ad846e9bc2c9a2fc21266bf280e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240309_120210_jpg.rf.5b2b41d3908a6c8d2cc6fd4f3006bdab.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Motion-Sensor, IC-Base-14-Pin, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240306_144215_jpg.rf.8266022dfc1469529aaea5c6fcf34a1b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240309_112841_jpg.rf.cc5852497e5fcd9ff2175a8c3408978a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG20240309114740_jpg.rf.c14b7c25f2fed4800e2187978d33247d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, Motion-Sensor, IC-Base-14-Pin, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240417_115403_jpg.rf.53bf73aaed5e9a595b54d404d5be531e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Film-Capacitor, Resistor"
+  },
+  {
+    "image": "IMG20240228125705_jpg.rf.99d41b064917fb9fd3011b4938528906.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Tact-Switch, Pin-Header, Capacitor-470mf, MOSFET, Capacitor-10mf, BJT-Transistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG20240306120839_jpg.rf.f01cef01b9afaf85fd1e7c6242112a6e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, TCRT5000"
+  },
+  {
+    "image": "IMG20240309112748_jpg.rf.b61e5944228f904b9e67156be26ba15d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240303_111459_jpg.rf.11f445399013e3da38d39fabb2ee25f1.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240220_135723_jpg.rf.0ff88ae88bf6b102c93373ad0a34778f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "9-Volt-Battery, IC-Chip, LCD-Display"
+  },
+  {
+    "image": "IMG20240303110129_jpg.rf.f69afec48f2ac3cf680a5de6ff36b2fe.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_5238_JPG.rf.28fc9f778168921bf7926bd0c4c445ac.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Sonar-Sensor, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240306_120433_jpg.rf.962769289037319b32952b8dba6c966b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 3-3-Volt-Battery, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240306_120807_jpg.rf.e5a36fae12c0f1befd4f2df7c5c694a4.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, 3-3-Volt-Battery, Arduino-Mega, Raindrops-Module, Breadboard"
+  },
+  {
+    "image": "IMG_20240228_132351_jpg.rf.a89adea384ebb787fb3034b79f129dfc.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Pin-Header, IGBT, Low-Voltage-Ceramic-Capacitor, MOSFET, NTC-Thermistor, Zener-Diode"
+  },
+  {
+    "image": "IMG20240220135244_jpg.rf.67896633ce6b3c734bcc10ef21ad5823.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Motor-Driver, Inductor, 9-Volt-Battery, IC-Chip"
+  },
+  {
+    "image": "IMG20240219114137_jpg.rf.26d61e3934b9d0bdc12450cb4ff08744.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Motor-Driver, Film-Capacitor, Gas-Sensor, Sonar-Sensor"
+  },
+  {
+    "image": "IMG_20240417_115042_jpg.rf.d8becf3b60a547ab345e4a53d91bed32.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Film-Capacitor, Zener-Diode, Resistor"
+  },
+  {
+    "image": "IMG_20240309_113054_jpg.rf.76cbf1a60e0f66c520167d6568ae3409.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240219_113711_jpg.rf.73592dbfb956713954c415060015c988.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LDR-Sensor, Film-Capacitor, Sonar-Sensor, Motor-Driver, MLC-Capacitor, Gas-Sensor"
+  },
+  {
+    "image": "IMG_20240303_105837_jpg.rf.f757de19c155f88dfc26781e3fae6b7d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM"
+  },
+  {
+    "image": "IMG_20240228_132436_jpg.rf.1f38f885e7816cf977d3ff6370fe9b4f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Pin-Header, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, NTC-Thermistor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240306_143943_jpg.rf.59afcfb92025019e4ed8ede91a198934.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240220_132056_jpg.rf.a837dfe589d463b576be27cd1b010515.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Push-Switch, Inductor, IC-Chip, Buzzer"
+  },
+  {
+    "image": "IMG20240303110214_jpg.rf.42a2d0ef482d33cbb5ce934a98a73fac.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Taper-Potentiometer, Raindrops-Module, FT-232-USB-Serial-Module"
+  },
+  {
+    "image": "IMG_20240220_133024_jpg.rf.64df91f54b138445e1c1415caedcc635.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Push-Switch, LCD-Display, Motor-Driver, 9-Volt-Battery, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240309_115144_jpg.rf.0455676e52950ffa7b79475294c70e06.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "GSM-Module, Trimmer-Potentiometer, IC-Base-14-Pin, Water-Sensor, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG_20240220_114930_jpg.rf.b443e1496d702c6d19987ab43b73930f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Fuse-Base, Diode, Bluetooth-Module, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240228_131416_jpg.rf.678a6c01efd8521610930f1868f31220.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Zener-Diode"
+  },
+  {
+    "image": "IMG_20240417_115349_jpg.rf.dfc99d0e111e482969ece3572475d1e9.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Film-Capacitor, Resistor, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240220_114936_jpg.rf.5b54d7d2ccb68d38b87483bdfca9172e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "RFID-Scanner, Heat-Sink, Diode, Fuse-Base, Bluetooth-Module, Fuse, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240220_132322_jpg.rf.5d90ec795020ac9177d733d3df7f06c9.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Inductor, Buzzer, Servo-Motor"
+  },
+  {
+    "image": "IMG_5233_JPG.rf.946cd7ccb8a81fe04ba84d5e8652b21b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Sonar-Sensor, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240303_110604_jpg.rf.1661e74922b224221db2fc0d3612a51d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "FT-232-USB-Serial-Module"
+  },
+  {
+    "image": "IMG_5299_JPG.rf.ff8ad5632cceaf978ec907f4cd4fc307.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, OLED-Display, Arduino-Uno"
+  },
+  {
+    "image": "IMG20240228132533_jpg.rf.143880b7203bf01cbc7f4389bf0950a9.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Tact-Switch, Rocker-Switch, 1-5-Volt-Battery, Capacitor-10mf, BJT-Transistor, Keypad, Soil-Moisture-Sensor"
+  },
+  {
+    "image": "IMG_5225_JPG.rf.d9458a6cdb3978a8dd7e53c19ac8b14b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240220_131738_jpg.rf.fbe647d388305137d824ea8dc3bc97f9.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Motor-Driver, Push-Switch, IC-Chip, LCD-Display"
+  },
+  {
+    "image": "IMG_20240306_143648_jpg.rf.7c326233b042232c6daf340b1ffaefff.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240228_133000_jpg.rf.65570f0f0eedeed199f4921274fe091f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, Tact-Switch, 1-5-Volt-Battery, IGBT, MOSFET, Capacitor-10mf"
+  },
+  {
+    "image": "IMG_5296_JPG.rf.2941acd1f061976defc115b03b2c8967.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, OLED-Display, Arduino-Uno, ESP32"
+  },
+  {
+    "image": "IMG_20240306_120648_jpg.rf.067731625dc3398e3a1105397428edeb.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, 3-3-Volt-Battery, Arduino-Mega, Raindrops-Module, Breadboard"
+  },
+  {
+    "image": "IMG_5193_JPG.rf.b18f51aa6ccef2f012b40d4b723ae271.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Sonar-Sensor, Gas-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240220_134137_jpg.rf.2ddd06351f0f48c9c1f0f5ff18c0547b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buzzer, Push-Switch, LCD-Display, Inductor, 9-Volt-Battery, IC-Chip, Servo-Motor"
+  },
+  {
+    "image": "IMG_20240228_123116_jpg.rf.3220aa9aef7e3bc7777145a86be7cf44.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, MOSFET, Capacitor-10mf, Fuse, BJT-Transistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG20240220121703_jpg.rf.55fe7748ced798efb890a1a72e617e5d.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Fuse, Heat-Sink, Fuse-Base, High-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240228124445_jpg.rf.c6486ef417d1e1500fc957bd3df310ed.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano, Pin-Header, Tact-Switch, Rocker-Switch, IGBT, 1-5-Volt-Battery, MOSFET, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240306_144150_jpg.rf.0ebb8f67a5e9b4c96570ff12a6b7b15e.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Buck-Converter, 7-Segment-Display, Arduino-Mega, TCRT5000, Breadboard"
+  },
+  {
+    "image": "IMG_20240303_111552_jpg.rf.a1d3f09ed89b2661735f8879933ffe24.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240228_132355_jpg.rf.1c17a8b8cf4d37fdf475aa05278ef1c0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Pin-Header, IGBT, Low-Voltage-Ceramic-Capacitor, MOSFET, NTC-Thermistor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240306_120752_jpg.rf.82276aa1b943f41819d50577adc1b2f0.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, 3-3-Volt-Battery, Arduino-Mega, Raindrops-Module, Breadboard"
+  },
+  {
+    "image": "IMG20240219113926_jpg.rf.9724c69342e44e72e934b2fc66f21012.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LDR-Sensor, Film-Capacitor, Sonar-Sensor, MLC-Capacitor, Gas-Sensor"
+  },
+  {
+    "image": "IMG_20240228_123641_jpg.rf.f4abc9c0bcb6416755a85bd6d036f715.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Tact-Switch, Low-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG_20240228_135857_jpg.rf.74cbf8bb1567609d816831fa83f2c871.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Tact-Switch, Pin-Header, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, Capacitor-10mf, BJT-Transistor, Keypad, NTC-Thermistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_5268_JPG.rf.0ec67ed3886071375e0772292b2782bb.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, Arduino-Uno, Sonar-Sensor, OLED-Display"
+  },
+  {
+    "image": "IMG_20240309_113356_jpg.rf.d0f07ff64ee895962ccfc3edbc5fd5dc.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IC-Base-28-Pin, Trimmer-Potentiometer, Bridge-Rectifier, Motion-Sensor"
+  },
+  {
+    "image": "IMG_20240228_132444_jpg.rf.2516904628e0b15db734007e04edd52b.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano, Pin-Header, IGBT, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, MOSFET, NTC-Thermistor, Zener-Diode"
+  },
+  {
+    "image": "IMG20240228123032_jpg.rf.6fd6968fa07c5b4701d8d0a25f030732.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano, Pin-Header, Tact-Switch, Rocker-Switch, IGBT, 1-5-Volt-Battery, Keypad, NTC-Thermistor"
+  },
+  {
+    "image": "IMG_5298_JPG.rf.df5409ccac597fc47724d561d844147f.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "LED-Light, ESP32, OLED-Display, Arduino-Uno"
+  },
+  {
+    "image": "IMG_20240220_115051_jpg.rf.49e9d8d02f507512436a41a7966826d1.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Fuse, Diode, High-Voltage-Ceramic-Capacitor, Bluetooth-Module"
+  },
+  {
+    "image": "IMG_20240228_141139_jpg.rf.fe90078c696587c9fc3d417bfd1028c3.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Tact-Switch, IGBT, MOSFET, IR-Sensor"
+  },
+  {
+    "image": "IMG_20240228_135615_jpg.rf.595f3682cd5c6a1099b7f8dea268a8d6.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "IR-Sensor, Pin-Header, Arduino-Nano, Tact-Switch, Rocker-Switch, 1-5-Volt-Battery, Low-Voltage-Ceramic-Capacitor, Capacitor-470mf, MOSFET, IGBT, Capacitor-10mf, BJT-Transistor, Keypad, NTC-Thermistor, Soil-Moisture-Sensor, Zener-Diode"
+  },
+  {
+    "image": "IMG_20240228_125719_jpg.rf.bcc68968898621daa5b94a7895e75c27.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Arduino-Nano, NTC-Thermistor, IGBT, Low-Voltage-Ceramic-Capacitor"
+  },
+  {
+    "image": "IMG20240219113831_jpg.rf.ed5be8ce7f85c63010b471366a38e691.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Motor-Driver, LDR-Sensor, Sonar-Sensor, MLC-Capacitor"
+  },
+  {
+    "image": "IMG20240309115335_jpg.rf.6ad540faa5368da45bb973134108bc92.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Relay-Module, GSM-Module, Trimmer-Potentiometer, Humidity-Sensor, IC-Base-14-Pin, Water-Sensor, Motion-Sensor, Bridge-Rectifier, IC-Base-28-Pin"
+  },
+  {
+    "image": "IMG20240303110422_jpg.rf.4557efe72f4ddd25a4ec1ac70b352e8c.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "ESP32-CAM, FT-232-USB-Serial-Module, 3-3-Volt-Battery, Taper-Potentiometer, Raindrops-Module, DC-Motor"
+  },
+  {
+    "image": "IMG_20240228_141443_jpg.rf.185fa7cad8d4545b764313c408901aff.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Rocker-Switch, Keypad"
+  },
+  {
+    "image": "IMG_20240228_123716_jpg.rf.c1a8abba79e512ad3b271ad1fd7f1424.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "Tact-Switch, BJT-Transistor, Arduino-Nano, MOSFET"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "image": "transistor_21_jpg.rf.wrf6E0wB7DGXzYb3tSMu.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_24_jpg.rf.nGOK2brPfyoC9377Odtw.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_25_jpg.rf.Q3r6FmmFUMzfqXBRU0CA.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_2_jpg.rf.H9nQwJc8zoNnAzOCI6GR.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_33_jpg.rf.zzhXaL86X3yJvSFiGlad.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_43_jpg.rf.yHcrCdUZNjfeBAIhkdkt.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_46_jpg.rf.VlJB40LHoJBpW1l4z6IR.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_47_jpg.rf.NJ339MTAwzV1fSw4NcBD.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_4_jpg.rf.dQhszQgzv8CPye8rg74l.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_60_jpg.rf.aEwZM78ojbOT088YEBsY.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_61_jpg.rf.iE2gvOf2Bycyssk1BDdi.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_64_jpg.rf.1xJ1ri5tDtEmynXfDzNn.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_65_jpg.rf.Q9x6GV4BVY73jvXQCCD1.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_66_jpg.rf.XPya3ARfYuqX111wp9oU.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_67_jpg.rf.owLfIciwcW4VzjO97VDh.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_69_jpg.rf.9ior4DWuLJl1fxQF7ttE.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_6_jpg.rf.8RQJgxFor9eyvRHJPTyr.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_77_jpg.rf.lXnThJCjR1CvOCgZE1yq.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_7_jpg.rf.3D0VB5hiTVoJpgwhZaQw.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_85_jpg.rf.INAyKP8iHMuPBtn2At6a.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_96_jpg.rf.su6Ca0s18vpvuThN7K32.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "transistor_9_jpg.rf.odrj5mkzGx0QxCCHz7Ml.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "transistor"
+  },
+  {
+    "image": "types-capacitors-realistic-isolated_41472-24_jpg.rf.IGALBWdSpoNpdl6sElHy.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "condensator"
+  },
+  {
+    "image": "yellow-LED-resistor_102_jpg.rf.qI3ULN2dhjwx1l1H1wss.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_134_jpg.rf.k8N8ZVzmkEuCRK3H0qbz.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_147_jpg.rf.HNUpJTViPOput8dVxV7E.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_149_jpg.rf.PZ1DmkdKfHCSLuuuiXDM.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_161_jpg.rf.gvU2QYnmHD1fPuZ6ZRrL.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_163_jpg.rf.EcEVmCgkF2FhNFQ5JjRN.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_166_jpg.rf.3li75HUv3JdQD1QfAQr3.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_168_jpg.rf.VUsi61tQjJGqkeU90YXa.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_176_jpg.rf.a8aW3PsPh0H7YWjhil7v.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_1_jpg.rf.09jNl7GsAmh7FblZt1V5.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_227_jpg.rf.bRqU1xSWIdWOhE8zU0CV.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_22_jpg.rf.CTfzBYANcLVjvWEjnlIz.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_24_jpg.rf.8hrPLS2Q1idrM2wXg9Be.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_30_jpg.rf.FvfRpwxasJgZaP8L1Iey.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_31_jpg.rf.uF1h07sMVysZGGOX2m4s.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_33_jpg.rf.SxnOwWFshifcqvV8GSKl.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_390_jpg.rf.wWRrxwYNspuEcy7Jqjiu.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_392_jpg.rf.6mlb2Jss7kFXOHglbpy9.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_39_jpg.rf.VEGG8t20hVfxyRzvkNfO.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_411_jpg.rf.vvLRkdD6gSuZ5TZNKwQQ.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_43_jpg.rf.QsZR0RPHLJpTz807PRuc.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_468_jpg.rf.E0T7ZDJmZAJ2LtWA9R6U.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_574_jpg.rf.u0s3jDOvT08OheBkKOJF.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_61_jpg.rf.gjunBSACHo8VxVzRx58E.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_88_jpg.rf.yPR9iSMW9RBU9NmJJFtr.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_93_jpg.rf.15DioWVYXyhwXDrNHVyF.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  },
+  {
+    "image": "yellow-LED-resistor_95_jpg.rf.pCoPPb2NMXKemN2qV5c7.jpg",
+    "question": "What electronic components are in this image?",
+    "ground_truth": "led"
+  }
+]

@@ -1,0 +1,63 @@
+# ElectroCom61 Local Training Configuration
+# For training on local GPU (requires CUDA)
+
+model_name: "LiquidAI/LFM2.5-VL-450M"
+torch_dtype: "bfloat16"
+
+# LoRA configuration
+use_lora: true
+lora_r: 16  # Smaller for local training
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target_modules:
+  - "q_proj"
+  - "k_proj"
+  - "v_proj"
+  - "o_proj"
+
+# Training datasets - local paths
+train_datasets:
+  - path: "data/electrocom_grounding_train.jsonl"
+    type: "conversation"
+
+# Evaluation dataset
+eval_datasets:
+  - path: "data/electrocom_grounding_eval.jsonl"
+    type: "conversation"
+    metrics: ["grounding_iou"]
+    limit: 50
+
+# Training hyperparameters - adjusted for local GPU
+num_train_epochs: 3
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 8  # Effective batch size = 16
+learning_rate: 2.0e-4
+warmup_ratio: 0.03
+lr_scheduler_type: "cosine"
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+# Optimization
+optim: "adamw_torch"
+bf16: true
+tf32: true
+
+# Logging and checkpointing
+logging_steps: 10
+eval_steps: 200
+save_steps: 200
+save_total_limit: 2
+output_dir: "./outputs"
+
+# Evaluation
+eval_strategy: "steps"
+eval_on_start: false
+load_best_model_at_end: true
+metric_for_best_model: "eval_grounding_iou"
+greater_is_better: true
+
+# Data processing
+max_seq_length: 2048
+image_size: 640
+preprocessing_num_workers: 2

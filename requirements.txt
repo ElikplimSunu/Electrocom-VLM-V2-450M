@@ -1,0 +1,5 @@
+modal>=0.63.0
+huggingface-hub>=0.20.0
+pyyaml>=6.0
+pillow>=10.0.0
+tqdm>=4.66.0

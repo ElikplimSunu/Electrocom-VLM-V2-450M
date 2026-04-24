@@ -1,0 +1,25 @@
+[project]
+name = "electrocom-vlm-finetuning"
+version = "0.1.0"
+description = "Fine-tune LFM2.5-VL-450M on ElectroCom61 dataset"
+requires-python = ">=3.10"
+dependencies = [
+    "modal>=0.63.0",
+    "huggingface-hub>=0.20.0",
+    "pyyaml>=6.0",
+    "pillow>=10.0.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+inference = [
+    "torch>=2.0.0",
+    "transformers>=4.40.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = []

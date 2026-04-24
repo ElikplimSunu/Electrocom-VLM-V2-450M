@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['condensator', 'inductor', 'led', 'resistor', 'transistor']
+
+roboflow:
+  workspace: erics-workspace-6zkbb
+  project: erics-workspace-6zkbb
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/erics-workspace-6zkbb/erics-workspace-6zkbb/dataset

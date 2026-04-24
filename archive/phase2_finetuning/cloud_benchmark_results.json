@@ -1,0 +1,94 @@
+{
+  "Base LFM2.5-VL-450M": {
+    "accuracy": 13.333333333333334,
+    "avg_tps": 72.01679616998113,
+    "samples": [
+      {
+        "image": "transistor_96_jpg.rf.su6Ca0s18vpvuThN7K32.jpg",
+        "gt": [
+          "transistor"
+        ],
+        "pred": "\nWhat electronic components are in this image?\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\n",
+        "correct": false
+      },
+      {
+        "image": "transistor_9_jpg.rf.odrj5mkzGx0QxCCHz7Ml.jpg",
+        "gt": [
+          "transistor"
+        ],
+        "pred": "\nWhat electronic components are in this image?\n\nThe electronic components in this image are:\n\nThe electronic components in this image are:\n\nThe electronic components in this image are:\n\nThe electronic components in this image are:\n\nThe electronic components in this image are:\n\nThe electronic components in this image are:\n\nThe electronic components in this image are:\n\n",
+        "correct": false
+      },
+      {
+        "image": "types-capacitors-realistic-isolated_41472-24_jpg.rf.IGALBWdSpoNpdl6sElHy.jpg",
+        "gt": [
+          "condensator"
+        ],
+        "pred": "\nWhat electronic components are in this image?\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components are:\n\nThe electronic components",
+        "correct": false
+      },
+      {
+        "image": "yellow-LED-resistor_102_jpg.rf.qI3ULN2dhjwx1l1H1wss.jpg",
+        "gt": [
+          "led"
+        ],
+        "pred": "\nWhat electronic components are in this image?\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\nThe electronic components are in this image.\n\n",
+        "correct": false
+      },
+      {
+        "image": "yellow-LED-resistor_134_jpg.rf.k8N8ZVzmkEuCRK3H0qbz.jpg",
+        "gt": [
+          "led"
+        ],
+        "pred": "\nWhat electronic components are in this image? A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A. A.",
+        "correct": false
+      }
+    ]
+  },
+  "Electrocom VLM (Fine-tuned)": {
+    "accuracy": 23.333333333333332,
+    "avg_tps": 61.67281632978139,
+    "samples": [
+      {
+        "image": "transistor_96_jpg.rf.su6Ca0s18vpvuThN7K32.jpg",
+        "gt": [
+          "transistor"
+        ],
+        "pred": "\nWhat electronic components are in this image??\n?\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n??\n",
+        "correct": false
+      },
+      {
+        "image": "transistor_9_jpg.rf.odrj5mkzGx0QxCCHz7Ml.jpg",
+        "gt": [
+          "transistor"
+        ],
+        "pred": "\nWhat electronic components are in this image? \n1. Pnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnpnp",
+        "correct": false
+      },
+      {
+        "image": "types-capacitors-realistic-isolated_41472-24_jpg.rf.IGALBWdSpoNpdl6sElHy.jpg",
+        "gt": [
+          "condensator"
+        ],
+        "pred": "\nWhat electronic components are in this image?\n\nThe image contains a list of all the electronic components that are used in the circuit diagram.\n\nThe image contains a list of all the electronic components used in the circuit diagram.\n\nThe image contains a list of all the electronic components used in the circuit diagram.\n\nThe image contains a list of all the electronic components",
+        "correct": false
+      },
+      {
+        "image": "yellow-LED-resistor_102_jpg.rf.qI3ULN2dhjwx1l1H1wss.jpg",
+        "gt": [
+          "led"
+        ],
+        "pred": "\nWhat electronic components are in this image???\n\nThe image contains three electronic components: Ceramically-Filored-Filed-Gomberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberberber",
+        "correct": true
+      },
+      {
+        "image": "yellow-LED-resistor_134_jpg.rf.k8N8ZVzmkEuCRK3H0qbz.jpg",
+        "gt": [
+          "led"
+        ],
+        "pred": "\nWhat electronic components are in this image???\n\nThe image contains three electronic components: Ceramically-Filoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredoredored",
+        "correct": false
+      }
+    ]
+  }
+}

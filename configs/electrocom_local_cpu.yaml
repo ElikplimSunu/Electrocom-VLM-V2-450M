@@ -1,0 +1,59 @@
+# ElectroCom61 Local CPU/Small GPU Configuration
+# Optimized for systems without powerful GPUs
+
+model_name: "LiquidAI/LFM2.5-VL-450M"
+torch_dtype: "float32"  # Use float32 for CPU compatibility
+
+# LoRA configuration - very small for CPU training
+use_lora: true
+lora_r: 8  # Minimal rank for CPU
+lora_alpha: 16
+lora_dropout: 0.05
+lora_target_modules:
+  - "q_proj"
+  - "v_proj"
+
+# Training datasets - local paths
+train_datasets:
+  - path: "../data/electrocom_grounding_train.jsonl"
+    type: "conversation"
+
+# Evaluation dataset
+eval_datasets:
+  - path: "../data/electrocom_grounding_eval.jsonl"
+    type: "conversation"
+    metrics: ["grounding_iou"]
+    limit: 20  # Small eval set for faster iteration
+
+# Training hyperparameters - minimal for CPU
+num_train_epochs: 1
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16  # Effective batch size = 16
+learning_rate: 1.0e-4
+warmup_ratio: 0.03
+lr_scheduler_type: "cosine"
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+# Optimization
+optim: "adamw_torch"
+fp16: false  # Disable for CPU
+bf16: false  # Disable for CPU
+
+# Logging and checkpointing
+logging_steps: 10
+eval_steps: 500
+save_steps: 500
+save_total_limit: 1
+output_dir: "../outputs"
+
+# Evaluation
+eval_strategy: "steps"
+eval_on_start: false
+
+# Data processing
+max_seq_length: 1024  # Reduced for CPU
+image_size: 384  # Smaller images for CPU
+preprocessing_num_workers: 2
+dataloader_num_workers: 0  # Important for CPU

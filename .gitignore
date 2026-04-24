@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data and outputs
+data/
+outputs/
+checkpoints/
+*.gguf
+*.bin
+*.safetensors
+
+# Logs
+*.log
+wandb/
+.wandb/
+
+# Modal
+.modal/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# leap-finetune (cloned repo)
+leap-finetune/
+
+# llama.cpp (cloned repo)
+llama.cpp/
+\n# Training and Evaluation Artifacts\narchive/\nelectrocom-vlm-v2-f16.gguf\n*.gguf\n*.zip\n*.jsonl\noutputs/
